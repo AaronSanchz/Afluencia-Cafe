@@ -1,6 +1,6 @@
 # Publicar Afluencia Café
 
-Esta guía prepara el despliegue académico sin guardar contraseñas ni cadenas privadas en GitHub.
+La entrega usa el servicio gratuito [afluencia-cafe-api](https://afluencia-cafe-api.onrender.com/api/health) y un clúster gratuito de Atlas. Esta guía permite preparar una copia del proyecto con una base de prueba propia.
 
 ## 1. Subir el código a GitHub
 
@@ -58,9 +58,8 @@ flutter build apk --release --dart-define=API_BASE_URL=https://TU-SERVICIO.onren
 
 El archivo queda en `app/build/app/outputs/flutter-apk/app-release.apk`. Si el servicio gratuito de Render estuvo inactivo, su primera respuesta puede tardar mientras vuelve a iniciarse; revisa los [límites del plan gratuito](https://render.com/docs/free).
 
-## Qué sigue pendiente después de subir el código
+## Verificar un nuevo despliegue
 
-- Crear el clúster y usuario de Atlas, y completar la lista de IP permitidas.
-- Desplegar el Blueprint en la cuenta de Render.
-- Cargar la semilla en la base de prueba.
-- Recompilar el APK con la URL real de Render y probar el inicio de sesión contra esa API.
+- Comprueba que `/api/health` devuelva un estado disponible.
+- Inicia sesión con las dos cuentas de demostración y prueba una predicción.
+- Compila el APK con la URL del nuevo servicio si cambió y comprueba el inicio de sesión desde Android.

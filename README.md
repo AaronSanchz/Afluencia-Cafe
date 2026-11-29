@@ -4,6 +4,12 @@ Prototipo académico móvil para registrar datos experimentales de afluencia en 
 
 > **Alcance:** es un prototipo escolar. Los datos incluidos por la semilla son sintéticos y solo sirven para mostrar el flujo de la app y del modelo; no describen una cafetería real ni demuestran precisión comercial.
 
+## Demostración en línea
+
+La API publicada en Render usa MongoDB Atlas y tiene 900 conteos sintéticos para la evaluación. El APK de la entrega apunta a esta API. [Comprobar el estado de la API](https://afluencia-cafe-api.onrender.com/api/health)
+
+Para iniciar sesión con los dos roles, solicita al responsable del proyecto las contraseñas de evaluación por separado. Los correos son `cliente@afluenciacafe.local` y `admin@afluenciacafe.local`.
+
 ## Qué permite demostrar
 
 - Inicio de sesión con los roles cliente y administrador.
@@ -12,7 +18,7 @@ Prototipo académico móvil para registrar datos experimentales de afluencia en 
 - Predicción supervisada de personas para una fecha y hora elegidas.
 - Comparación de error del modelo con una predicción de referencia.
 - Panel administrativo con tabla, gráfica, estadísticas y promoción persistente de un cliente.
-- API alojable en Render y APK Android construido con Flutter.
+- API publicada en Render y APK Android construido con Flutter.
 
 ## Tecnologías
 
@@ -22,7 +28,7 @@ Prototipo académico móvil para registrar datos experimentales de afluencia en 
 | API | Node.js y Express | Modelo y Controlador (MC) |
 | Base de datos | MongoDB Atlas | Mongoose |
 | Modelo didáctico | Regresión lineal supervisada | Entrenada en la API con registros guardados |
-| Publicación prevista | GitHub y Render | Código fuente y servicio web |
+| Publicación | GitHub y Render | Código fuente y servicio web |
 
 ## Estructura
 
@@ -118,7 +124,7 @@ La semilla crea conteos sintéticos para 60 días en horas de cafetería. La app
 
 El backend valida las entradas y los permisos en cada operación. Cambiar un identificador en una petición no concede acceso a registros ajenos. Las contraseñas se guardan con hash; la API nunca devuelve hashes ni tokens ajenos.
 
-## Recorrido manual de demostracion
+## Recorrido manual en una base desechable
 
 1. Inicia sesion con ambas cuentas y confirma que cada rol recibe su panel.
 2. En cliente, captura una hora libre; confirma que aparece en **Mis registros**. Intenta repetir la misma fecha y hora: el servidor debe rechazar el duplicado.
