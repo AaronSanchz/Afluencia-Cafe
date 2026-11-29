@@ -135,4 +135,3 @@ Estas son instrucciones para la demostracion; no significan que esas comprobacio
 El archivo `render.yaml` prepara un servicio Node.js en el plan gratuito. Render suspende el servicio gratuito después de 15 minutos sin tráfico; su primera respuesta al reactivarse puede tardar cerca de un minuto. El plan tiene límites de uso y el ancho de banda excedente puede generar cargos, así que revisa el consumo en Render. Al conectar el repositorio, configura `MONGODB_URI` y `JWT_SECRET` como variables privadas; no las escribas en este README ni en el código Flutter. La base de datos permanece en Atlas y el sistema de archivos del servicio no se usa para guardar datos. [Límites actuales del plan gratuito de Render](https://render.com/docs/free).
 
 Para subir el código desde el navegador, configurar Atlas y publicar el Blueprint paso a paso, consulta [docs/PUBLICACION.md](docs/PUBLICACION.md).
-

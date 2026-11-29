@@ -1,0 +1,30 @@
+# Credenciales y configuracion privada
+.env
+**/.env
+!.env.example
+
+# Flutter / Dart
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/android/build/
+app/android/.kotlin/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+app/android/**/*.jks
+app/**/*.iml
+
+# Node.js
+api/node_modules/
+api/npm-debug.log*
+work/
+outputs/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
